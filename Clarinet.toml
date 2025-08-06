@@ -1,0 +1,29 @@
+[project]
+name = 'Decentralized-Public-Occupational-Safety-and-Health-System'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.hazardous-material-oversight]
+path = 'contracts/hazardous-material-oversight.clar'
+clarity_version = 2
+epoch = 2.5
+
+[contracts.occupational-injury-reporting]
+path = 'contracts/occupational-injury-reporting.clar'
+clarity_version = 2
+epoch = 2.5
+
+[contracts.occupational-injury-reporting_]
+path = 'contracts/occupational-injury-reporting_.clar'
+clarity_version = 2
+epoch = 2.5
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
